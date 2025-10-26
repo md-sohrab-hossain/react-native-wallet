@@ -1,3 +1,245 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Reusable Component Classes */
+@layer components {
+  /* Container Styles */
+  .container-base {
+    @apply flex-1 bg-coffee-bg;
+  }
+  
+  .container-centered {
+    @apply flex-1 bg-coffee-bg p-5 justify-center;
+  }
+
+  .loading-container {
+    @apply flex-1 justify-center items-center bg-coffee-bg;
+  }
+
+  /* Button Styles */
+  .btn-primary {
+    @apply bg-coffee-primary rounded-xl p-4 items-center mt-2.5 mb-5 shadow-sm;
+  }
+  
+  .btn-primary-text {
+    @apply text-white text-lg font-semibold;
+  }
+
+  .btn-outline {
+    @apply flex-row items-center justify-center py-3 rounded-3xl border border-coffee-border;
+  }
+
+  .btn-outline-active {
+    @apply bg-coffee-primary border-coffee-primary;
+  }
+
+  .btn-icon {
+    @apply p-2.5 rounded-full bg-coffee-card shadow-sm;
+  }
+
+  /* Input Styles */
+  .input-base {
+    @apply bg-white rounded-xl p-4 mb-4 border border-coffee-border text-base text-coffee-text;
+  }
+
+  .input-error {
+    @apply border-coffee-expense;
+  }
+
+  .input-container {
+    @apply flex-row items-center border border-coffee-border rounded-xl p-1 mb-5 bg-white;
+  }
+
+  .input-icon {
+    @apply mx-3;
+  }
+
+  .verification-input {
+    @apply bg-white rounded-xl p-4 mb-4 border border-coffee-border text-base text-coffee-text w-full text-center tracking-wider;
+  }
+
+  /* Card Styles */
+  .card-base {
+    @apply bg-coffee-card m-4 rounded-2xl p-4 shadow-sm;
+  }
+
+  .balance-card {
+    @apply bg-coffee-card rounded-2xl p-5 mb-5 shadow-sm;
+  }
+
+  .transaction-card {
+    @apply bg-coffee-card rounded-xl mb-2.5 flex-row items-center shadow-sm;
+  }
+
+  /* Text Styles */
+  .title-large {
+    @apply text-3xl font-bold text-coffee-text my-4 text-center;
+  }
+
+  .title-medium {
+    @apply text-lg font-semibold text-coffee-text mb-4;
+  }
+
+  .text-body {
+    @apply text-base text-coffee-text;
+  }
+
+  .text-light {
+    @apply text-sm text-coffee-textLight;
+  }
+
+  .balance-amount {
+    @apply text-3xl font-bold text-coffee-text mb-5;
+  }
+
+  .stat-label {
+    @apply text-sm text-coffee-textLight mb-1;
+  }
+
+  .stat-amount {
+    @apply text-lg font-semibold;
+  }
+
+  /* Header Styles */
+  .header-base {
+    @apply flex-row justify-between items-center p-5 border-b border-coffee-border;
+  }
+
+  .header-title {
+    @apply text-lg font-semibold text-coffee-text;
+  }
+
+  .header-left {
+    @apply flex-1 flex-row items-center;
+  }
+
+  .header-right {
+    @apply flex-row items-center gap-3;
+  }
+
+  /* Transaction Item Styles */
+  .transaction-content {
+    @apply flex-1 flex-row p-4 items-center;
+  }
+
+  .category-icon-container {
+    @apply w-10 h-10 rounded-full bg-gray-100 justify-center items-center mr-3;
+  }
+
+  .transaction-details {
+    @apply flex-1;
+  }
+
+  .transaction-title {
+    @apply text-base font-medium text-coffee-text mb-1;
+  }
+
+  .transaction-category {
+    @apply text-sm text-coffee-textLight;
+  }
+
+  .transaction-amount {
+    @apply text-base font-semibold;
+  }
+
+  .transaction-date {
+    @apply text-xs text-coffee-textLight;
+  }
+
+  .delete-button {
+    @apply p-4 border-l border-coffee-border;
+  }
+
+  /* Error Box */
+  .error-box {
+    @apply bg-red-50 p-3 rounded-lg border-l-4 border-l-coffee-expense mb-4 flex-row items-center w-full;
+  }
+
+  .error-text {
+    @apply text-coffee-text ml-2 flex-1 text-sm;
+  }
+
+  /* Empty State */
+  .empty-state {
+    @apply bg-coffee-card rounded-2xl p-8 items-center justify-center mt-2.5 shadow-sm;
+  }
+
+  .empty-state-icon {
+    @apply mb-4;
+  }
+
+  .empty-state-title {
+    @apply text-lg font-semibold text-coffee-text mb-2;
+  }
+
+  .empty-state-text {
+    @apply text-coffee-textLight text-sm text-center mb-5 leading-5;
+  }
+
+  /* Grid and Layout */
+  .grid-container {
+    @apply flex-row flex-wrap gap-2.5;
+  }
+
+  /* Category Button */
+  .category-btn {
+    @apply flex-row items-center px-4 py-2.5 rounded-3xl border border-coffee-border bg-white;
+  }
+
+  .category-btn-active {
+    @apply bg-coffee-primary border-coffee-primary;
+  }
+
+  .category-btn-text {
+    @apply text-sm text-coffee-text;
+  }
+
+  .category-btn-text-active {
+    @apply text-white;
+  }
+
+  /* Amount Input */
+  .amount-container {
+    @apply flex-row items-center border-b border-coffee-border pb-4 mb-5;
+  }
+
+  .currency-symbol {
+    @apply text-3xl font-bold text-coffee-text mr-2;
+  }
+
+  .amount-input {
+    @apply flex-1 text-4xl font-bold text-coffee-text;
+  }
+
+  /* Footer */
+  .footer-container {
+    @apply flex-row justify-center items-center gap-2;
+  }
+
+  .footer-text {
+    @apply text-coffee-text text-base;
+  }
+
+  .link-text {
+    @apply text-coffee-primary text-base font-semibold;
+  }
+
+  /* Stats Divider */
+  .stat-divider {
+    @apply border-r border-coffee-border;
+  }
+
+  /* Save Button */
+  .save-button-container {
+    @apply flex-row items-center gap-1;
+  }
+
+  .save-button-disabled {
+    @apply opacity-50;
+  }
+
+  .save-button {
+    @apply text-base text-coffee-primary font-semibold;
+  }
+}
